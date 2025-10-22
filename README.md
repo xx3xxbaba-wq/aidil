@@ -1,0 +1,2 @@
+# aidil
+stock count
